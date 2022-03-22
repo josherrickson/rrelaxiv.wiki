@@ -12,4 +12,4 @@ Once a build is created, run `drat::insertPackage("/path/to/build", "docs/")`.
 
 ## Mac bulding:
 
-- `make check_mac` to run mac builder on current R version; email will include link to .zip.
+- `make check_mac` to run mac builder on current R version; email will include link to .tgz.
