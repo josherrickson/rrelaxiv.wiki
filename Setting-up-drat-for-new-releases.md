@@ -13,3 +13,9 @@ Once a build is created, run `drat::insertPackage("/path/to/build", "docs/")`.
 ## Mac bulding:
 
 - `make check_mac` to run mac builder on current R version; email will include link to .tgz.
+
+Currently `drat::insertPackages` doesn't work properly for M1 mac packages. Work-around is to place the .tgz file in bin/macosx/big-sur-arm64/contrib/4.X, then run the following:
+
+```r
+tools::write_PACKAGES("bin/macosx/big-sur-arm64/contrib/4.X/", type = "mac.binary", latestOnly = FALSE)
+```
