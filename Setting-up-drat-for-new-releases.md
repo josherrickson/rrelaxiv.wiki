@@ -19,3 +19,11 @@ Currently `drat::insertPackages` doesn't work properly for M1 mac packages. Work
 ```r
 tools::write_PACKAGES("bin/macosx/big-sur-arm64/contrib/4.X/", type = "mac.binary", latestOnly = FALSE)
 ```
+
+# Updating **pkgdown**
+
+Currently, everytime **pkgdown** updates, it clears out the entire gh-pages branch, and the package binaries/sources. To fix:
+
+1) Checkout the gh-pages branch and `git pull` as necessary.
+2) Run `git checkout main -- src/contib bin` to pull all necessary files into gh-pages.
+3) Commit and push.
