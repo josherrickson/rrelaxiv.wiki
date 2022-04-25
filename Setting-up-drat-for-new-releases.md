@@ -1,4 +1,4 @@
-Once a build is created, run `drat::insertPackage("/path/to/build", "docs/")`.
+Once a build is created, run `drat::insertPackage("/path/to/build", ".")`.
 
 ## Local building:
 
