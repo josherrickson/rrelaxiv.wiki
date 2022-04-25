@@ -19,5 +19,5 @@ Once a build is created, run `drat::insertPackage("/path/to/build", ".")`.
 Currently, everytime **pkgdown** updates, it clears out the entire gh-pages branch, and the package binaries/sources. To fix:
 
 1) Checkout the gh-pages branch and `git pull` as necessary.
-2) Run `git checkout main -- src/contib bin` to pull all necessary files into gh-pages.
+2) Run `git checkout main -- src/contrib bin` to pull all necessary files into gh-pages.
 3) Commit and push.
