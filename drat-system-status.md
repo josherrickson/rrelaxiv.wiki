@@ -1,4 +1,4 @@
-All others but Source refer to binary builds.
+All others but Source refer to binary builds. If you've gotten it running on an Untested system, please [let me know](https://github.com/josherrickson/rrelaxiv/issues)!
 
 | 4.2.X | Status |
 |-|-|
