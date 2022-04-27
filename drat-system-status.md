@@ -50,10 +50,6 @@ so, you need gfortran installed locally. This probably was required to build R
 from source originally so you should be fine, but if somehow it wasn't, you can
 follow the directions [here](https://mac.r-project.org/tools/) to get it
 installed.
-| Mac Intel | 4.1.X | Untested |
-| Windows | 4.2.X | Untested
-| Windows | 4.1.X | Installs and runs confirmed :heavy_check_mark:|
-| Windows | 4.0.X | Installs and runs confirmed :heavy_check_mark:|
 
 ## Mac versions
 
