@@ -7,6 +7,13 @@ All others but Source refer to binary builds. If you've gotten it running on an 
 | Mac Intel | Untested |
 | Windows | Untested |
 
+| 4.2.X | Status |
+|-|-|
+| Source| Confirmed working on M1 Mac :heavy_check_mark: |
+| Mac M1| Installs and runs confirmed :heavy_check_mark: |
+| Mac Intel | Installs and runs confirmed :heavy_check_mark: |
+| Windows | Untested |
+
 | 4.1.X | Status |
 |-|-|
 | Source | Confirmed working on M1 Mac :heavy_check_mark: |
