@@ -19,7 +19,7 @@ All others but Source refer to binary builds. If you've gotten it running on an 
 On a Mac, things can get slightly tricky depending on how you installed R.
 Specifically, you could have installed the binary version of the package from
 CRAN (Downloading either downloading "R-X.Y.Z.pkg" or "R-X.Y.Z-arm64.pkg" from
-[https://cran.r-project.org/bin/macosx/]), or you could have built R from
+<https://cran.r-project.org/bin/macosx/>), or you could have built R from
 source, either by downloading the source directly from CRAN, or more likely
 installing through [homebrew](https://brew.sh) or
 [MacPorts](https://www.macports.org) or similar.
