@@ -1,6 +1,6 @@
 All others but Source refer to binary builds. If you've gotten it running on an Untested system, please [let me know](https://github.com/josherrickson/rrelaxiv/issues)!
 
-| 4.2.X | Status |
+| 4.3.X | Status |
 |-|-|
 | Source| Confirmed working on M1 Mac :heavy_check_mark: |
 | Mac M1| Installs and runs confirmed :heavy_check_mark: |
